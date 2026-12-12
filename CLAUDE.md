@@ -76,8 +76,8 @@ t-wada style RED → GREEN → REFACTOR independent commits. test-unit. Real fix
 
 ## Related projects
 
-- `~/dev/src/github.com/bash0C7/swift_gem` — scaffold/Mkmf framework
-- `~/dev/src/github.com/bash0C7/rb-vision-ocrmac` — OCR-only sibling, study piece
+- `~/dev/src/github.com/minishibakobo/swift_gem` — scaffold/Mkmf framework
+- `~/dev/src/github.com/minishibakobo/rb-vision-ocrmac` — OCR-only sibling, study piece
 - `~/dev/src/github.com/bash0C7/archives_go_jp_searcher` — depends on rb-vision-ocrmac (not this gem); leave that wiring alone
 
 ## Environment requirements
