@@ -15,7 +15,7 @@ OCR functionality overlaps with [rb-vision-ocrmac](https://github.com/bash0C7/rb
 Install from source:
 
 ```bash
-git clone https://github.com/bash0C7/rb-vision-mac.git
+git clone https://github.com/minishibakobo/rb-vision-mac.git
 cd rb-vision-mac
 bundle install
 bundle exec rake compile

@@ -10,12 +10,12 @@ Gem::Specification.new do |spec|
 
   spec.summary = "Ruby binding for Apple Vision framework on macOS"
   spec.description = "Calls Apple Vision framework's text recognition and face detection from Ruby on macOS / Apple Silicon. Built on top of swift_gem. Sibling of rb-vision-ocrmac."
-  spec.homepage = "https://github.com/bash0C7/rb-vision-mac"
+  spec.homepage = "https://github.com/minishibakobo/rb-vision-mac"
   spec.license = "MIT"
   spec.required_ruby_version = ">= 4.0"
 
   spec.metadata["homepage_uri"] = spec.homepage
-  spec.metadata["source_code_uri"] = "https://github.com/bash0C7/rb-vision-mac"
+  spec.metadata["source_code_uri"] = "https://github.com/minishibakobo/rb-vision-mac"
 
   gemspec = File.basename(__FILE__)
   spec.files = IO.popen(%w[git ls-files -z], chdir: __dir__, err: IO::NULL) do |ls|
